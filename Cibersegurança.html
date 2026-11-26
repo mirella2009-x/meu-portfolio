@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cibersegurança</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --vinho-escuro: rgb(110, 37, 37);
+            --vermelho: rgb(173, 38, 38);
+            --fundo: #f4f4f5;
+            --branco: #ffffff;
+            --borda: #e4e4e7;
+            --texto: #3f3f46;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+            background: var(--fundo);
+            color: var(--texto);
+            line-height: 1.8;
+            min-height: 100vh;
+            padding: 56px 20px 80px;
+        }
+
+        header {
+            max-width: 760px;
+            margin: 0 auto 32px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 6vw, 3.2rem);
+            font-weight: 700;
+            color: var(--vermelho);
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: clamp(1.05rem, 3vw, 1.3rem);
+            font-weight: 500;
+            color: var(--vinho-escuro);
+            margin-top: 12px;
+        }
+
+        .divisor {
+            height: 1px;
+            background: var(--borda);
+            border: none;
+            max-width: 760px;
+            margin: 0 auto 32px;
+        }
+
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            background: var(--branco);
+            border: 1px solid var(--borda);
+            border-radius: 14px;
+            padding: 44px 48px;
+        }
+
+        article p {
+            font-size: 1.02rem;
+            text-align: justify;
+            hyphens: auto;
+        }
+
+        article p + p {
+            margin-top: 26px;
+            padding-top: 26px;
+            border-top: 1px solid var(--borda);
+        }
+
+        .imagem-ciberseguranca {
+            display: block;
+            width: 100%;
+            max-width: 480px;
+            height: auto;
+            margin: 36px auto 0;
+            border-radius: 12px;
+            border: 1px solid var(--borda);
+        }
+
+        @media (max-width: 600px) {
+            article {
+                padding: 28px 22px;
+            }
+
+            article p {
+                text-align: left;
+                font-size: 0.98rem;
+            }
+
+            .imagem-ciberseguranca {
+                margin-top: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Cibersegurança</h1>
+        <h2>Proteção e segurança no mundo digital</h2>
+    </header>
+
+    <hr class="divisor">
+
+    <article>
+        <p>
+            Entre as principais práticas de cibersegurança estão a utilização de senhas seguras, criptografia, autenticação em duas etapas, antivírus e sistemas de monitoramento. Essas ferramentas ajudam a prevenir problemas como roubo de informações, fraudes, invasões e vazamento de dados.
+        </p>
+
+        <p>
+            Uma das principais referências da área é o NIST (National Institute of Standards and Technology), que desenvolveu o Cybersecurity Framework 2.0, um modelo que orienta organizações na identificação, proteção, detecção, resposta e recuperação diante de riscos digitais.
+        </p>
+
+        <p>
+            A cibersegurança é fundamental para o futuro da tecnologia, pois quanto mais conectada a sociedade se torna, maior é a necessidade de proteger informações e garantir que os sistemas funcionem de maneira confiável. Suas aplicações podem ser encontradas em bancos, empresas, hospitais, redes sociais e praticamente todos os serviços que utilizam informações digitais.
+        </p>
+
+        <img
+            class="imagem-ciberseguranca"
+            src="https://tse4.mm.bing.net/th/id/OIP.pOJR3ByOHTKuIuuJe5UdcQHaEO?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+            alt="Imagem ilustrativa sobre cibersegurança"
+        >
+    </article>
+
+</body>
+</html>

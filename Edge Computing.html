@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edge Computing</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --vinho-escuro: rgb(110, 37, 37);
+            --vermelho: rgb(173, 38, 38);
+            --fundo: #f4f4f5;
+            --branco: #ffffff;
+            --borda: #e4e4e7;
+            --texto: #3f3f46;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+            background: var(--fundo);
+            color: var(--texto);
+            line-height: 1.8;
+            min-height: 100vh;
+            padding: 56px 20px 80px;
+        }
+
+        header {
+            max-width: 760px;
+            margin: 0 auto 32px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 6vw, 3.2rem);
+            font-weight: 700;
+            color: var(--vermelho);
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: clamp(1.05rem, 3vw, 1.3rem);
+            font-weight: 500;
+            color: var(--vinho-escuro);
+            margin-top: 12px;
+        }
+
+        .divisor {
+            height: 1px;
+            background: var(--borda);
+            border: none;
+            max-width: 760px;
+            margin: 0 auto 32px;
+        }
+
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            background: var(--branco);
+            border: 1px solid var(--borda);
+            border-radius: 14px;
+            padding: 44px 48px;
+        }
+
+        article p {
+            font-size: 1.02rem;
+            text-align: justify;
+            hyphens: auto;
+        }
+
+        article p + p {
+            margin-top: 26px;
+            padding-top: 26px;
+            border-top: 1px solid var(--borda);
+        }
+
+        .imagem-edge {
+            display: block;
+            width: 100%;
+            max-width: 480px;
+            height: auto;
+            margin: 36px auto 0;
+            border-radius: 12px;
+            border: 1px solid var(--borda);
+        }
+
+        @media (max-width: 600px) {
+            article {
+                padding: 28px 22px;
+            }
+
+            article p {
+                text-align: left;
+                font-size: 0.98rem;
+            }
+
+            .imagem-edge {
+                margin-top: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Edge Computing</h1>
+        <h2>Processamento de dados mais próximo de onde são gerados</h2>
+    </header>
+
+    <hr class="divisor">
+
+    <article>
+        <p>
+            Edge Computing, ou computação de borda, é um modelo de processamento de dados que consiste em aproximar a capacidade de processamento e armazenamento dos dispositivos e locais onde as informações são geradas. Diferentemente de modelos que dependem principalmente de servidores distantes ou da computação em nuvem, essa tecnologia permite que parte do processamento aconteça mais perto da origem dos dados.
+        </p>
+
+        <p>
+            Seu funcionamento está relacionado à utilização de dispositivos locais, sensores, servidores e equipamentos conectados que conseguem processar informações sem precisar enviar todos os dados para um centro de processamento remoto. Isso contribui para diminuir o tempo de resposta, reduzir o tráfego de informações na rede e permitir decisões mais rápidas.
+        </p>
+
+        <p>
+            Um exemplo dessa tecnologia pode ser observado em câmeras inteligentes, veículos conectados e equipamentos industriais. Esses dispositivos podem analisar informações localmente e responder a determinadas situações com maior agilidade, sem depender exclusivamente de uma conexão constante com a nuvem.
+        </p>
+
+        <p>
+            O Edge Computing é uma tendência importante para o desenvolvimento da Internet das Coisas (IoT), das cidades inteligentes, da inteligência artificial e de outros sistemas que necessitam de respostas rápidas. Sua utilização permite criar soluções tecnológicas mais eficientes, especialmente em situações nas quais o tempo de processamento é fundamental.
+        </p>
+
+        <img
+            class="imagem-edge"
+            src="https://tse4.mm.bing.net/th/id/OIP.aM-0xCeZ_sLlRfmtZgWZKgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+            alt="Ilustração sobre Edge Computing"
+        >
+    </article>
+
+</body>
+</html>

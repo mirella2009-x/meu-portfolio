@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Projetos</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', Arial, sans-serif;
+            background-color: #f4f4f5;
+            color: #3f3f46;
+            padding: 35px 20px;
+        }
+
+        header {
+            background-color: #6e2525;
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        header h2 {
+            font-size: 17px;
+            font-weight: 400;
+            color: #f0dddd;
+        }
+
+        .galeria {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .projeto {
+            background-color: #ffffff;
+            padding: 30px;
+            margin-bottom: 28px;
+            border-radius: 10px;
+            border: 1px solid #e4e4e7;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .projeto:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        }
+
+        .projeto h3 {
+            color: #ad2626;
+            font-size: 21px;
+            margin-bottom: 18px;
+            line-height: 1.4;
+        }
+
+        .projeto p {
+            font-size: 15px;
+            line-height: 1.8;
+            text-align: justify;
+            color: #52525b;
+        }
+
+        .projeto img {
+            display: block;
+            width: 45%;
+            max-width: 400px;
+            height: auto;
+            margin: 25px auto 5px;
+            border-radius: 8px;
+            border: 1px solid #e4e4e7;
+        }
+
+        .acesso {
+            text-align: center;
+            margin: 45px 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #ad2626;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 7px;
+            font-size: 15px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #6e2525;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 18px 13px;
+            }
+
+            header {
+                padding: 35px 15px;
+            }
+
+            header h1 {
+                font-size: 26px;
+            }
+
+            header h2 {
+                font-size: 15px;
+            }
+
+            .projeto {
+                padding: 21px;
+            }
+
+            .projeto h3 {
+                font-size: 19px;
+            }
+
+            .projeto p {
+                font-size: 14px;
+            }
+
+            .projeto img {
+                width: 100%;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Galeria de Projetos</h1>
+        <h2>Projetos realizados ao longo do ano</h2>
+    </header>
+
+    <main class="galeria">
+
+        <article class="projeto">
+            <h3>1º Bimestre — Jogo de conscientização sobre inclusão e sustentabilidade</h3>
+
+            <p>
+                Desenvolvimento de um jogo digital inspirado na ODS 11, com foco na inclusão de pessoas com deficiência visual e na sustentabilidade urbana. O jogo consiste em ajudar uma personagem cega a percorrer um caminho, removendo obstáculos e lixos para evitar acidentes. O objetivo é conscientizar sobre a importância de manter os espaços públicos limpos, seguros e acessíveis.
+            </p>
+
+            <img width="30%" src="c:\Users\arthur\Downloads\Back to School Educational Presentation in Blue, Red, and Green Retro Pixel Art Video Game Style.jpg" alt="Imagem da tela inicial do jogo">
+        </article>
+
+        <article class="projeto">
+            <h3>2º Bimestre — Sistema de gerenciamento de vendas (Tech Fast)</h3>
+
+            <p>
+                Desenvolvimento de um sistema para auxiliar a loja Gabisa no controle e na organização de vendas de roupas femininas. O sistema conta com funcionalidades de login, cadastro e consulta de funcionários, registro de vendas e geração de relatórios, facilitando o acompanhamento das metas e a gestão das informações do comércio.
+            </p>
+
+            <img width="30%" src="d:\Cover (1).png" alt="Logotipo Tech Fast">
+        </article>
+
+        <article class="projeto">
+            <h3>3º Bimestre — Sistema de reservas de laboratórios</h3>
+
+            <p>
+                Desenvolvimento de um sistema de reservas de laboratórios utilizando Python, Streamlit, XAMPP e MySQL. O projeto teve como objetivo permitir o cadastro e o gerenciamento de reservas de laboratórios, proporcionando o primeiro contato com bancos de dados, integração com MySQL e armazenamento de informações.
+            </p>
+
+            <img width="30%" src="c:\Users\arthur\Downloads\Sistema de Reservas de Laboratórios.png" alt="Página inicial do sistema de reserva de laboratório">
+        </article>
+
+        <div class="acesso">
+            <a class="btn" href="https://1drv.ms/f/c/7b53da66bb3734b3/IgBmnm5Ue-wVRp2vvFZ7yp49AUYsPX6Ta89VgbfIVHb6CJo?e=dHCqaH" target="_blank">
+                Acesse meus projetos
+            </a>
+        </div>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --vinho-escuro: rgb(110, 37, 37);
+            --vermelho: rgb(173, 38, 38);
+            --fundo: #f4f4f5;
+            --branco: #ffffff;
+            --borda: #e4e4e7;
+            --texto: #3f3f46;
+        }
+ 
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+ 
+        html {
+            scroll-behavior: smooth;
+        }
+ 
+        body {
+            font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+            background: var(--fundo);
+            color: var(--texto);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+ 
+      
+        nav {
+            background: var(--branco);
+            border-bottom: 1px solid var(--borda);
+            padding: 16px 24px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 22px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+ 
+        nav a {
+            color: var(--vinho-escuro);
+            text-decoration: none;
+            font-size: 0.88rem;
+            font-weight: 500;
+            padding: 6px 2px;
+            border-bottom: 2px solid transparent;
+            transition: color 0.2s ease, border-color 0.2s ease;
+        }
+ 
+        nav a:hover {
+            color: var(--vermelho);
+            border-bottom-color: var(--vermelho);
+        }
+ 
+        nav a.destaque {
+            font-weight: 700;
+            color: var(--vermelho);
+        }
+ 
+
+        main {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 56px 20px 80px;
+        }
+ 
+        h1 {
+            font-size: clamp(2.2rem, 6vw, 3.2rem);
+            font-weight: 700;
+            color: var(--vermelho);
+            text-align: center;
+            letter-spacing: -0.5px;
+        }
+ 
+        .divisor {
+            border: none;
+            height: 1px;
+            margin: 36px 0;
+            background: var(--borda);
+        }
+ 
+        .card {
+            background: var(--branco);
+            border: 1px solid var(--borda);
+            border-radius: 14px;
+            padding: 34px;
+            margin-top: 28px;
+        }
+ 
+        h2 {
+            color: var(--vinho-escuro);
+            font-size: 1.35rem;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+ 
+
+        .perfil {
+            text-align: center;
+        }
+ 
+        .perfil img {
+            width: 200px;
+            max-width: 60%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 1px solid var(--borda);
+            display: block;
+            margin: 6px auto 24px;
+            background: var(--fundo);
+        }
+ 
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: var(--vermelho);
+            background: var(--branco);
+            padding: 11px 26px;
+            border: 1px solid var(--vermelho);
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+ 
+        .btn:hover {
+            color: var(--vinho-escuro);
+            border-color: var(--vinho-escuro);
+            background: var(--fundo);
+        }
+ 
+
+        ul.skills {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+ 
+        ul.skills li {
+            background: var(--fundo);
+            color: var(--vinho-escuro);
+            font-weight: 500;
+            font-size: 0.92rem;
+            padding: 8px 16px;
+            border-radius: 8px;
+            border: 1px solid var(--borda);
+        }
+ 
+        .contato {
+            text-align: center;
+        }
+ 
+        @media (max-width: 600px) {
+            .card { padding: 24px 18px; }
+            nav { gap: 4px 16px; }
+            nav a { font-size: 0.8rem; }
+        }
+    </style>
+</head>
+<body>
+ 
+  <nav>
+    <a href="Ciências Humanas.html"> Ciências Humanas </a>
+    <a href="Natureza.html"> Natureza </a>
+    <a href="Matématica.html"> Matématica </a>
+    <a href="Liguagens.html"> Linguagens </a>
+    <a href="Cibersegurança.html"> Cibersegurança </a>
+    <a href="Blockchain.html"> Blockchain </a>
+    <a href="Automação.html"> Automação </a>
+    <a href="Edge Computing.html"> Edge Computing </a>
+    <a class="destaque" href="Galeria.html">Galeria de projetos</a>
+  </nav>
+ 
+  <main>
+ 
+    <h1>Portifólio</h1>
+ 
+    <section class="card perfil">
+        <h2>Mirella da Silva</h2>
+        <img src="d:\WhatsApp Image 2026-11-12 at 22.29.15.jpeg" alt="Imagem minha">
+        <a class="btn" href="https://www.linkedin.com/in/mirella-santos-0aa54441a">
+            Clique aqui para acessar meu LinkedIn!
+        </a>
+    </section>
+ 
+    <hr class="divisor">
+ 
+    <section class="card">
+        <h2>Hard Skills</h2>
+        <ul class="skills">
+            <li>Python (básico)</li>
+            <li>MySQL</li>
+            <li>Lógica da programação</li>
+            <li>Banco de dados</li>
+            <li>Desenvolvimento de sistemas</li>
+            <li>Pacote Oficce</li>
+            <li>Desenvolvimento de projetos acadêmicos</li>
+        </ul>
+    </section>
+ 
+    <section class="card">
+        <h2>Soft Skills</h2>
+        <ul class="skills">
+            <li>Trablho em equipe</li>
+            <li>Comunicação</li>
+            <li>Resolução de problemas</li>
+            <li>Facilidade de aprendizagem</li>
+            <li>Responsabilidade</li>
+        </ul>
+    </section>
+ 
+    <hr class="divisor">
+ 
+    <section class="card contato">
+        <h2>Contato ↓ </h2>
+        <a class="btn" href="Contato.html">Entre em contato!</a>
+    </section>
+ 
+  </main>
+ 
+</body>
+</html>

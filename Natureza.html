@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciências da Natureza</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --vinho-escuro: rgb(110, 37, 37);
+            --vermelho: rgb(173, 38, 38);
+            --fundo: #f4f4f5;
+            --branco: #ffffff;
+            --borda: #e4e4e7;
+            --texto: #3f3f46;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+            background: var(--fundo);
+            color: var(--texto);
+            line-height: 1.8;
+            min-height: 100vh;
+            padding: 56px 20px 80px;
+        }
+
+        header {
+            max-width: 760px;
+            margin: 0 auto 32px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 6vw, 3.2rem);
+            font-weight: 700;
+            color: var(--vermelho);
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: clamp(1.05rem, 3vw, 1.3rem);
+            font-weight: 500;
+            color: var(--vinho-escuro);
+            margin-top: 12px;
+        }
+
+        .divisor {
+            border: none;
+            height: 1px;
+            background: var(--borda);
+            max-width: 760px;
+            margin: 0 auto 32px;
+        }
+
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            background: var(--branco);
+            border: 1px solid var(--borda);
+            border-radius: 14px;
+            padding: 44px 48px;
+        }
+
+        article p {
+            font-size: 1.02rem;
+            text-align: justify;
+            hyphens: auto;
+        }
+
+        article p + p {
+            margin-top: 26px;
+            padding-top: 26px;
+            border-top: 1px solid var(--borda);
+        }
+
+        @media (max-width: 600px) {
+            article {
+                padding: 28px 22px;
+            }
+
+            article p {
+                text-align: left;
+                font-size: 0.98rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Ciências da Natureza</h1>
+        <h2>A ciência por trás do pensamento lógico</h2>
+    </header>
+
+    <hr class="divisor">
+
+    <article>
+
+        <p>
+            As Ciências da Natureza contribuíram para o desenvolvimento do meu raciocínio lógico por meio da observação, investigação e análise de fenômenos. Nas disciplinas de Biologia, Física e Química, aprendi a observar situações, identificar causas e consequências e buscar explicações com base em evidências.
+        </p>
+
+        <p>
+            Essas habilidades se conectam diretamente à programação, já que a criação de um código exige organização, atenção aos detalhes e capacidade de identificar e corrigir erros. Assim, os conhecimentos científicos me ajudaram a desenvolver uma maneira mais analítica de pensar e encontrar soluções para diferentes problemas.
+        </p>
+
+        <p>
+            Além disso, pude compreender como a ciência e a tecnologia são essenciais em áreas como a saúde, contribuindo para o desenvolvimento de equipamentos, exames, pesquisas e soluções que melhoram a qualidade de vida das pessoas.
+        </p>
+
+    </article>
+
+</body>
+</html>

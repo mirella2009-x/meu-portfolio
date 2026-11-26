@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemática</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --vinho-escuro: rgb(110, 37, 37);
+            --vermelho: rgb(173, 38, 38);
+            --fundo: #f4f4f5;
+            --branco: #ffffff;
+            --borda: #e4e4e7;
+            --texto: #3f3f46;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+            background: var(--fundo);
+            color: var(--texto);
+            line-height: 1.8;
+            min-height: 100vh;
+            padding: 56px 20px 80px;
+        }
+
+        header {
+            max-width: 760px;
+            margin: 0 auto 32px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 6vw, 3.2rem);
+            font-weight: 700;
+            color: var(--vermelho);
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: clamp(1.05rem, 3vw, 1.3rem);
+            font-weight: 500;
+            color: var(--vinho-escuro);
+            margin-top: 12px;
+        }
+
+        .divisor {
+            height: 1px;
+            background: var(--borda);
+            border: none;
+            max-width: 760px;
+            margin: 0 auto 32px;
+        }
+
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            background: var(--branco);
+            border: 1px solid var(--borda);
+            border-radius: 14px;
+            padding: 44px 48px;
+        }
+
+        article p {
+            font-size: 1.02rem;
+            text-align: justify;
+            hyphens: auto;
+        }
+
+        article p + p {
+            margin-top: 26px;
+            padding-top: 26px;
+            border-top: 1px solid var(--borda);
+        }
+
+        @media (max-width: 600px) {
+            article {
+                padding: 28px 22px;
+            }
+
+            article p {
+                text-align: left;
+                font-size: 0.98rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Matemática</h1>
+        <h2>A base matemática da programação</h2>
+    </header>
+
+    <hr class="divisor">
+
+    <article>
+        <p>
+            A Matemática foi uma das áreas que mais contribuíram para o desenvolvimento da minha lógica de programação, pois está diretamente relacionada à organização do pensamento e à resolução de problemas. Por meio de cálculos, equações, interpretação de gráficos e identificação de padrões, desenvolvi habilidades que utilizo ao pensar em soluções computacionais.
+        </p>
+
+        <p>
+            Na programação, os conhecimentos matemáticos aparecem em diversas situações, como na utilização de variáveis, operações, estruturas condicionais e estruturas de repetição. Para desenvolver um código corretamente, é necessário compreender os problemas, organizar as informações e estabelecer uma sequência lógica de instruções para alcançar determinado resultado.
+        </p>
+
+        <p>
+            Além disso, a Matemática me ensinou a ter mais atenção e precisão na realização de atividades, entendendo que pequenos erros podem interferir no resultado final. Dessa maneira, percebi que seus conhecimentos vão muito além dos números, sendo fundamentais para construir algoritmos, desenvolver sistemas e solucionar desafios na área da tecnologia.
+        </p>
+    </article>
+
+</body>
+</html>

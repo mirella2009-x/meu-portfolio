@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automação e Robótica</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --vinho-escuro: rgb(110, 37, 37);
+            --vermelho: rgb(173, 38, 38);
+            --fundo: #f4f4f5;
+            --branco: #ffffff;
+            --borda: #e4e4e7;
+            --texto: #3f3f46;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+            background: var(--fundo);
+            color: var(--texto);
+            line-height: 1.8;
+            min-height: 100vh;
+            padding: 56px 20px 80px;
+        }
+
+        header {
+            max-width: 760px;
+            margin: 0 auto 32px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 6vw, 3.2rem);
+            font-weight: 700;
+            color: var(--vermelho);
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: clamp(1.05rem, 3vw, 1.3rem);
+            font-weight: 500;
+            color: var(--vinho-escuro);
+            margin-top: 12px;
+        }
+
+        .divisor {
+            height: 1px;
+            background: var(--borda);
+            border: none;
+            max-width: 760px;
+            margin: 0 auto 32px;
+        }
+
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            background: var(--branco);
+            border: 1px solid var(--borda);
+            border-radius: 14px;
+            padding: 44px 48px;
+        }
+
+        article p {
+            font-size: 1.02rem;
+            text-align: justify;
+            hyphens: auto;
+        }
+
+        article p + p {
+            margin-top: 26px;
+            padding-top: 26px;
+            border-top: 1px solid var(--borda);
+        }
+
+        .imagem-automacao {
+            display: block;
+            width: 100%;
+            max-width: 480px;
+            height: auto;
+            margin: 36px auto 0;
+            border-radius: 12px;
+            border: 1px solid var(--borda);
+        }
+
+        @media (max-width: 600px) {
+            article {
+                padding: 28px 22px;
+            }
+
+            article p {
+                text-align: left;
+                font-size: 0.98rem;
+            }
+
+            .imagem-automacao {
+                margin-top: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Automação e Robótica</h1>
+        <h2>Tecnologia que transforma processos e atividades</h2>
+    </header>
+
+    <hr class="divisor">
+
+    <article>
+        <p>
+            A automação e a robótica são áreas da tecnologia que buscam desenvolver sistemas e máquinas capazes de executar tarefas com pouca ou nenhuma intervenção humana. Enquanto a automação utiliza tecnologias para controlar processos e realizar atividades automaticamente, a robótica envolve a criação e programação de máquinas que conseguem executar movimentos e tarefas específicas.
+        </p>
+
+        <p>
+            Essas tecnologias funcionam por meio da integração de componentes como sensores, motores, controladores, softwares e sistemas de programação. A partir de instruções previamente definidas, os equipamentos conseguem realizar determinadas atividades, identificar informações do ambiente e, em alguns casos, adaptar suas ações conforme as condições encontradas.
+        </p>
+
+        <p>
+            Atualmente, a automação e a robótica estão presentes em diversos setores, principalmente nas indústrias, onde braços robóticos são utilizados em processos de montagem, soldagem, embalagem e transporte de materiais. Também podem ser encontradas em hospitais, centros de distribuição, agricultura e até mesmo em atividades domésticas.
+        </p>
+
+        <p>
+            A programação possui um papel essencial nesse desenvolvimento, pois é responsável por definir os comandos e as instruções que orientam o funcionamento dessas máquinas. Essa tendência demonstra como a tecnologia pode otimizar processos, aumentar a precisão das atividades e transformar a maneira como diferentes trabalhos são realizados.
+        </p>
+
+        <img
+            class="imagem-automacao"
+            src="https://tuenkers.com.br/wp-content/uploads/2024/07/automacao-industrial-confira-os-tipos-de-automacao-existentes-01.jpg"
+            alt="Imagem ilustrativa de automação e robótica industrial"
+        >
+    </article>
+
+</body>
+</html>

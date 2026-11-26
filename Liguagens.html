@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linguagens</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --vinho-escuro: rgb(110, 37, 37);
+            --vermelho: rgb(173, 38, 38);
+            --fundo: #f4f4f5;
+            --branco: #ffffff;
+            --borda: #e4e4e7;
+            --texto: #3f3f46;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+            background: var(--fundo);
+            color: var(--texto);
+            line-height: 1.8;
+            min-height: 100vh;
+            padding: 56px 20px 80px;
+        }
+
+        header {
+            max-width: 760px;
+            margin: 0 auto 32px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 6vw, 3.2rem);
+            font-weight: 700;
+            color: var(--vermelho);
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: clamp(1.05rem, 3vw, 1.3rem);
+            font-weight: 500;
+            color: var(--vinho-escuro);
+            margin-top: 12px;
+        }
+
+        .divisor {
+            height: 1px;
+            background: var(--borda);
+            border: none;
+            max-width: 760px;
+            margin: 0 auto 32px;
+        }
+
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            background: var(--branco);
+            border: 1px solid var(--borda);
+            border-radius: 14px;
+            padding: 44px 48px;
+        }
+
+        article p {
+            font-size: 1.02rem;
+            text-align: justify;
+            hyphens: auto;
+        }
+
+        article p + p {
+            margin-top: 26px;
+            padding-top: 26px;
+            border-top: 1px solid var(--borda);
+        }
+
+        @media (max-width: 600px) {
+            article {
+                padding: 28px 22px;
+            }
+
+            article p {
+                text-align: left;
+                font-size: 0.98rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Linguagens</h1>
+        <h2>A comunicação também faz parte da programação</h2>
+    </header>
+
+    <hr class="divisor">
+
+    <article>
+        <p>
+            A área de Linguagens contribuiu para desenvolver minha comunicação, interpretação e capacidade de organizar ideias. Por meio das disciplinas de Língua Portuguesa, Literatura, Inglês e Artes, trabalhei habilidades relacionadas à leitura, escrita, criatividade, expressão e compreensão de diferentes formas de comunicação.
+        </p>
+
+        <p>
+            Essas competências possuem uma relação importante com a programação, pois antes de desenvolver qualquer sistema é necessário compreender as informações, interpretar corretamente as instruções e organizar as ideias sobre o que precisa ser realizado. Além disso, a comunicação é essencial para o trabalho em equipe, a troca de conhecimentos, a apresentação de projetos e a documentação dos códigos desenvolvidos.
+        </p>
+
+        <p>
+            Outro ponto importante foi o contato com a Língua Inglesa, já que grande parte das linguagens de programação, ferramentas, comandos e documentações utilizadas na área de tecnologia possui termos nesse idioma. Assim, os conhecimentos adquiridos em Linguagens contribuíram não apenas para minha capacidade de comunicação, mas também para minha preparação para acompanhar as informações e os avanços do mundo tecnológico.
+        </p>
+    </article>
+
+</body>
+</html>

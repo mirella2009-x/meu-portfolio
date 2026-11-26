@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --vinho-escuro: rgb(110, 37, 37);
+            --vermelho: rgb(173, 38, 38);
+            --titulo: rgb(107, 21, 21);
+            --fundo: #f4f4f5;
+            --branco: #ffffff;
+            --borda: #e4e4e7;
+            --texto: #3f3f46;
+        }
+ 
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+ 
+        body {
+            font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+            background: var(--fundo);
+            color: var(--texto);
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 56px 20px 80px;
+        }
+ 
+        h1 {
+            font-size: clamp(2rem, 6vw, 3rem);
+            font-weight: 700;
+            color: var(--titulo);
+            text-align: center;
+            letter-spacing: -0.5px;
+            margin-bottom: 32px;
+        }
+ 
+        .container {
+            max-width: 560px;
+            margin: 0 auto;
+        }
+ 
+        form {
+            background: var(--branco);
+            border: 1px solid var(--borda);
+            border-radius: 14px;
+            padding: 34px;
+            text-align: left;
+        }
+ 
+        label {
+            display: block;
+            color: var(--vinho-escuro);
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+ 
+        .campo {
+            margin-bottom: 20px;
+        }
+ 
+        input,
+        textarea {
+            width: 100%;
+            font-family: inherit;
+            font-size: 0.95rem;
+            color: var(--texto);
+            background: var(--fundo);
+            border: 1px solid var(--borda);
+            border-radius: 8px;
+            padding: 12px 14px;
+            transition: border-color 0.2s ease, background 0.2s ease;
+        }
+ 
+        input::placeholder,
+        textarea::placeholder {
+            color: #a1a1aa;
+        }
+ 
+        input:focus,
+        textarea:focus {
+            outline: none;
+            background: var(--branco);
+            border-color: var(--vermelho);
+        }
+ 
+        textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+ 
+        button {
+            display: block;
+            width: 100%;
+            font-family: inherit;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--vermelho);
+            background: var(--branco);
+            padding: 12px 26px;
+            border: 1px solid var(--vermelho);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+ 
+        button:hover {
+            color: var(--vinho-escuro);
+            border-color: var(--vinho-escuro);
+            background: var(--fundo);
+        }
+ 
+        @media (max-width: 600px) {
+            form { padding: 24px 18px; }
+        }
+
+.notificacao {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    background: #ffffff;
+    color: #6b1515;
+    border-left: 5px solid #ad2626;
+    padding: 18px 24px;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+    font-size: 14px;
+    max-width: 350px;
+    z-index: 9999;
+    animation: aparecer 0.4s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+    </style>
+</head>
+<body>
+<h1>Entre em contato!</h1>
+<div class="container">
+
+    <form id="formContato">
+    <div class="campo">
+        <label for="nome">Nome completo</label>
+        <input id="nome" name="nome" type="text"
+            placeholder="Digite seu nome" required>
+    </div>
+
+    <div class="campo">
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email"
+            placeholder="seuemail@exemplo.com" required>
+    </div>
+
+    <div class="campo">
+        <label for="assunto">Assunto</label>
+        <input id="assunto" name="assunto" type="text"
+            placeholder="Qual motivo do contato?" required>
+    </div>
+
+    <div class="campo">
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem"
+            placeholder="Escreva sua mensagem..." required></textarea>
+    </div>
+
+    <button type="submit">Enviar mensagem!</button>
+</form>
+ 
+<section id="adminPanel" hidden>
+
+    <h2>Painel Administrativo</h2>
+
+    <p>Gerenciamento das mensagens recebidas.</p>
+
+    <div class="admin-info">
+        <strong>Total de mensagens:</strong>
+        <span id="totalMensagens">0</span>
+    </div>
+
+    <div id="listaMensagens"></div>
+
+    <button type="button" id="fecharPainel">
+        Fechar painel
+    </button>
+
+</section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+
+<script>
+
+emailjs.init({
+    publicKey: "97Gy_IjTmXISs-XQE"
+});
+
+const SERVICE_ID = "service_x74hw1p";
+const TEMPLATE_ID = "template_0ycj6mp";
+
+
+const CHAVE_MENSAGENS = "mensagensContato";
+
+function inicializarMensagens() {
+    let mensagens = JSON.parse(localStorage.getItem(CHAVE_MENSAGENS));
+
+    if (!mensagens || mensagens.length === 0) {
+        mensagens = [];
+
+        for (let i = 1; i <= 20; i++) {
+            mensagens.push({
+                id: i,
+                nome: `Visitante Teste ${i}`,
+                email: `visitante${i}@exemplo.com`,
+                assunto: "Contato de teste",
+                mensagem: `Esta é a mensagem de teste número ${i}.`,
+                data: new Date().toLocaleString("pt-BR"),
+                tipo: "teste"
+            });
+        }
+
+        localStorage.setItem(
+            CHAVE_MENSAGENS,
+            JSON.stringify(mensagens)
+        );
+    }
+}
+
+inicializarMensagens();
+
+
+
+document.getElementById("formContato").addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    const novaMensagem = {
+        id: Date.now(),
+        nome: document.getElementById("nome").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        assunto: document.getElementById("assunto").value.trim(),
+        mensagem: document.getElementById("mensagem").value.trim(),
+        data: new Date().toLocaleString("pt-BR"),
+        tipo: "recebida"
+    };
+
+    try 
+       { await emailjs.send(SERVICE_ID, TEMPLATE_ID, {
+            name: novaMensagem.nome,
+            email: novaMensagem.email,
+            title: novaMensagem.assunto,
+            message: novaMensagem.mensagem,
+            time: novaMensagem.data
+        });
+
+     
+        const mensagens = JSON.parse(
+            localStorage.getItem(CHAVE_MENSAGENS)
+        ) || [];
+
+        mensagens.push(novaMensagem);
+
+        localStorage.setItem(
+            CHAVE_MENSAGENS,
+            JSON.stringify(mensagens)
+        );
+
+        mostrarNotificacao("Mensagem enviada com sucesso! Agradeço por entrar em contato.");
+
+        document.getElementById("formContato").reset();
+
+    } catch (erro) {
+        console.error("Erro ao enviar mensagem:", erro);
+
+        mostrarNotificacao("Não foi possível enviar sua mensagem. Tente novamente.");
+    }
+});
+
+
+document.addEventListener("keydown", function(event) {
+    if (event.ctrlKey && event.shiftKey && event.key.toLowerCase() === "a") {
+        const painel = document.getElementById("adminPanel");
+        painel.hidden = !painel.hidden;
+
+        if (!painel.hidden) {
+            mostrarMensagens();
+        }
+    }
+});
+
+
+
+document.getElementById("fecharPainel").addEventListener("click", function() {
+    document.getElementById("adminPanel").hidden = true;
+});
+
+
+
+function mostrarMensagens() {
+    const mensagens = JSON.parse(
+        localStorage.getItem(CHAVE_MENSAGENS)
+    ) || [];
+
+    const lista = document.getElementById("listaMensagens");
+
+    document.getElementById("totalMensagens").textContent = mensagens.length;
+
+    lista.innerHTML = "";
+
+    mensagens.forEach(function(mensagem) {
+        const item = document.createElement("div");
+
+        item.style.background = "#ffffff";
+        item.style.border = "1px solid #e4e4e7";
+        item.style.padding = "18px";
+        item.style.marginTop = "15px";
+        item.style.borderRadius = "10px";
+
+        const titulo = document.createElement("h3");
+        titulo.textContent = mensagem.nome;
+
+        const email = document.createElement("p");
+        email.textContent = "E-mail: " + mensagem.email;
+
+        const assunto = document.createElement("p");
+        assunto.textContent = "Assunto: " + mensagem.assunto;
+
+        const texto = document.createElement("p");
+        texto.textContent = "Mensagem: " + mensagem.mensagem;
+
+        const data = document.createElement("p");
+        data.textContent = "Data: " + mensagem.data;
+
+        const tipo = document.createElement("p");
+        tipo.textContent = "Tipo: " + mensagem.tipo;
+
+        const excluir = document.createElement("button");
+        excluir.textContent = "Excluir mensagem";
+        excluir.style.marginTop = "12px";
+
+        excluir.onclick = function() {
+            excluirMensagem(mensagem.id);
+        };
+
+        item.append(
+            titulo,
+            email,
+            assunto,
+            texto,
+            data,
+            tipo,
+            excluir
+        );
+
+        lista.appendChild(item);
+    });
+}
+
+
+
+function excluirMensagem(id) {
+    if (!confirm("Deseja realmente excluir esta mensagem?")) return;
+
+    let mensagens = JSON.parse(
+        localStorage.getItem(CHAVE_MENSAGENS)
+    ) || [];
+
+    mensagens = mensagens.filter(item => item.id !== id);
+
+    localStorage.setItem(
+        CHAVE_MENSAGENS,
+        JSON.stringify(mensagens)
+    );
+
+    mostrarMensagens();
+}
+
+
+function mostrarNotificacao(mensagem) {
+    const notificacao = document.createElement("div");
+
+    notificacao.className = "notificacao";
+    notificacao.textContent = "✓ " + mensagem;
+
+    document.body.appendChild(notificacao);
+
+    setTimeout(function() {
+        notificacao.remove();
+    }, 4000);
+}
+
+</script>
